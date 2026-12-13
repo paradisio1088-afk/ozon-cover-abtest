@@ -800,3 +800,4 @@ requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api-performance.ozon.
 2026-12-11T15:46:16  итог: {"ran_at": "2026-12-11T18:46:03+03:00", "steps": {"rotate": "ok", "snapshot": "ok (2)", "collect": "ok", "analyze": "ok"}, "winner": null, "significant": false}
 2026-12-12T07:56:40  итог: {"ran_at": "2026-12-12T10:55:32+03:00", "steps": {"rotate": "ok", "snapshot": "ok (2)", "collect": "ok", "analyze": "ok"}, "winner": null, "significant": false}
 2026-12-12T23:29:28  итог: {"ran_at": "2026-12-13T02:29:20+03:00", "steps": {"rotate": "ok", "snapshot": "ok (2)", "collect": "ok", "analyze": "ok"}, "winner": null, "significant": false}
+2026-12-13T10:11:11  итог: {"ran_at": "2026-12-13T13:09:59+03:00", "steps": {"rotate": "ok", "snapshot": "ok (2)", "collect": "ok", "analyze": "ok"}, "winner": null, "significant": false}
