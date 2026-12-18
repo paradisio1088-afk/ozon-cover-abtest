@@ -816,3 +816,5 @@ requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api-performance.ozon.
 2026-12-17T16:57:02  итог: {"ran_at": "2026-12-17T19:54:54+03:00", "steps": {"rotate": "ok", "snapshot": "ok (2)", "collect": "ok", "analyze": "ok"}, "winner": null, "significant": false}
 2026-12-17T20:51:53  итог: {"ran_at": "2026-12-17T23:51:21+03:00", "steps": {"rotate": "ok", "snapshot": "ok (2)", "collect": "ok", "analyze": "ok"}, "winner": null, "significant": false}
 2026-12-18T00:00:01  итог: {"ran_at": "2026-12-18T02:59:09+03:00", "steps": {"rotate": "ok", "snapshot": "ok (2)", "collect": "ok", "analyze": "ok"}, "winner": null, "significant": false}
+2026-12-18T04:07:07  snapshot: Performance API: отчёт не готов за отведённое время
+2026-12-18T04:07:07  итог: {"ran_at": "2026-12-18T07:04:46+03:00", "steps": {"rotate": "ok", "snapshot": "ошибка: Performance API: отчёт не готов за отведённое время", "collect": "ok", "analyze": "ok"}, "winner": null, "significant": false}
