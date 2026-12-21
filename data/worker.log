@@ -921,3 +921,4 @@ Traceback (most recent call last):
 requests.exceptions.ReadTimeout: HTTPSConnectionPool(host='api-performance.ozon.ru', port=443): Read timed out. (read timeout=40)
 
 2026-12-21T07:53:23  итог: {"ran_at": "2026-12-21T10:52:27+03:00", "steps": {"rotate": "ok", "snapshot": "исключение", "collect": "ok", "analyze": "ok"}, "winner": null, "significant": false}
+2026-12-21T17:24:24  итог: {"ran_at": "2026-12-21T20:22:10+03:00", "steps": {"rotate": "ok", "snapshot": "ok (2)", "collect": "ok", "analyze": "ok"}, "winner": null, "significant": false}
