@@ -1081,3 +1081,4 @@ requests.exceptions.ConnectionError: ('Connection aborted.', ConnectionResetErro
 2026-12-30T00:32:55  итог: {"ran_at": "2026-12-30T03:30:30+03:00", "steps": {"rotate": "ok", "snapshot": "ошибка: Performance API: отчёт не готов за отведённое время", "collect": "ok", "analyze": "ok"}, "winner": null, "significant": false}
 2026-12-30T07:16:36  итог: {"ran_at": "2026-12-30T10:14:26+03:00", "steps": {"rotate": "ok", "snapshot": "ok (2)", "collect": "ok", "analyze": "ok"}, "winner": null, "significant": false}
 2026-12-30T15:10:16  итог: {"ran_at": "2026-12-30T18:10:07+03:00", "steps": {"rotate": "ok", "snapshot": "ok (2)", "collect": "ok", "analyze": "ok"}, "winner": null, "significant": false}
+2026-12-30T21:17:28  итог: {"ran_at": "2026-12-31T00:17:19+03:00", "steps": {"rotate": "ok", "snapshot": "ok (2)", "collect": "ok", "analyze": "ok"}, "winner": null, "significant": false}
